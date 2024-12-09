@@ -7,4 +7,5 @@ Borrower Management Requirement
 | FR-LCR-002   | ADMIN users should be able to set configurations to current loans under customer profile, both pre and post approval.    |CREATE    | ADMIN DASHBOARD|
 
 # DIAGRAM
-![467477910_8697704843660349_1365163272971510751_n](https://github.com/user-attachments/assets/aaa8bc57-30dd-407a-a2ad-263e753d9c65)
+
+![USEME](https://github.com/user-attachments/assets/6d9e74ca-0429-4bfe-a59f-cfb3ec4178ed)
